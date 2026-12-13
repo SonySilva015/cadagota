@@ -21,7 +21,7 @@ export default function App() {
       <Testimonials />
       <Contact />
       <WhatsAppButton
-        phoneNumber="926376713"
+        phoneNumber="924710590"
         message="Olá! Vim pelo site e gostaria de tirar uma dúvida."
       />
       <Footer />
